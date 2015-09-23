@@ -11,13 +11,13 @@ It is not to be taken as a joke, that the illiterates of the 21st century are th
 Contribute to the integration of the refugees in our society, by providing a programming course free of cost.
 
 ##What we offer
-*Tutors
+- Tutors
 
 ##What we need
-*Infrastructure: Computers with the course's software and a room with tables, chairs, and power outlets. **(A Berliner university's computer lab has agreed to help out with _at least_ the first dojo)**
-*Contact and organization of the participants
-*Translators
+- Infrastructure: Computers with the course's software and a room with tables, chairs, and power outlets. **(A Berliner university's computer lab has agreed to help out with _at least_ the first dojo)**
+- Contact and organization of the participants
+- Translators
 
 ##Who can participate
-*Refugees ages 5-17 **(refugees under 12 must be acommpanied by an adult)**
-*The number of participants has a maximum of approx. 35 (number of computers in the lab) + the number of laptops that can be brought by volunteers (The c-lab has space for approx. 40 people). This is under the condition that we get at least a tutor per every 3 participants (ideally it should be one-to-one, two-to-one is also ok). That means that as of now, we could tutor up to 24 kids.
+- Refugees ages 5-17 **(refugees under 12 must be acommpanied by an adult)**
+- The number of participants has a maximum of approx. 35 (number of computers in the lab) + the number of laptops that can be brought by volunteers (The c-lab has space for approx. 40 people). This is under the condition that we get at least a tutor per every 3 participants (ideally it should be one-to-one, two-to-one is also ok). That means that as of now, we could tutor up to 24 kids.
